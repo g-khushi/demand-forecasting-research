@@ -1,0 +1,39 @@
+{
+  "args": {
+    "config": "configs/config.yaml",
+    "models": [
+      "seasonal_naive",
+      "lightgbm",
+      "tft",
+      "mariod",
+      "mariod_exodrop"
+    ],
+    "scenarios": [
+      "clean",
+      "missing_10",
+      "missing_30",
+      "missing_50",
+      "delay_1",
+      "delay_3",
+      "delay_7",
+      "noise_low",
+      "noise_high",
+      "block_7",
+      "block_14",
+      "outliers",
+      "combined"
+    ],
+    "seed": 0,
+    "n_series": 100,
+    "epochs": 30,
+    "raw_dir": null,
+    "rebuild": false,
+    "tag": "phase3_multiseed_seed0"
+  },
+  "split_idx": {
+    "val_start": 678,
+    "cal_start": 762,
+    "test_start": 846
+  },
+  "n_series": 100
+}

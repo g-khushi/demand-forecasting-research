@@ -1,0 +1,101 @@
+store_nbr,family,sid,family_code,city,state,type,cluster
+1,BEVERAGES,0,2,Quito,Pichincha,D,13
+1,HOME CARE,1,16,Quito,Pichincha,D,13
+2,SEAFOOD,2,29,Quito,Pichincha,D,13
+3,HOME AND KITCHEN II,3,14,Quito,Pichincha,D,8
+4,HOME CARE,4,16,Quito,Pichincha,D,9
+4,LAWN AND GARDEN,5,17,Quito,Pichincha,D,9
+5,PERSONAL CARE,6,22,Santo Domingo,Santo Domingo de los Tsachilas,D,4
+6,BEVERAGES,7,2,Quito,Pichincha,D,13
+6,DELI,8,7,Quito,Pichincha,D,13
+7,DELI,9,7,Quito,Pichincha,D,8
+7,PET SUPPLIES,10,23,Quito,Pichincha,D,8
+8,EGGS,11,8,Quito,Pichincha,D,8
+8,MAGAZINES,12,20,Quito,Pichincha,D,8
+9,LINGERIE,13,18,Quito,Pichincha,B,6
+9,SEAFOOD,14,29,Quito,Pichincha,B,6
+10,CLEANING,15,5,Quito,Pichincha,C,15
+12,DAIRY,16,6,Latacunga,Cotopaxi,C,15
+12,GROCERY I,17,10,Latacunga,Cotopaxi,C,15
+12,HOME AND KITCHEN II,18,14,Latacunga,Cotopaxi,C,15
+12,"LIQUOR,WINE,BEER",19,19,Latacunga,Cotopaxi,C,15
+13,PLAYERS AND ELECTRONICS,20,24,Latacunga,Cotopaxi,C,15
+13,PREPARED FOODS,21,26,Latacunga,Cotopaxi,C,15
+14,POULTRY,22,25,Riobamba,Chimborazo,C,7
+15,CELEBRATION,23,4,Ibarra,Imbabura,C,15
+15,HARDWARE,24,12,Ibarra,Imbabura,C,15
+15,HOME CARE,25,16,Ibarra,Imbabura,C,15
+15,PREPARED FOODS,26,26,Ibarra,Imbabura,C,15
+16,AUTOMOTIVE,27,0,Santo Domingo,Santo Domingo de los Tsachilas,C,3
+17,DAIRY,28,6,Quito,Pichincha,C,12
+17,PLAYERS AND ELECTRONICS,29,24,Quito,Pichincha,C,12
+17,PRODUCE,30,27,Quito,Pichincha,C,12
+19,LINGERIE,31,18,Guaranda,Bolivar,C,15
+20,BEVERAGES,32,2,Quito,Pichincha,B,6
+20,CLEANING,33,5,Quito,Pichincha,B,6
+20,EGGS,34,8,Quito,Pichincha,B,6
+20,GROCERY II,35,11,Quito,Pichincha,B,6
+20,"LIQUOR,WINE,BEER",36,19,Quito,Pichincha,B,6
+21,DAIRY,37,6,Santo Domingo,Santo Domingo de los Tsachilas,B,6
+21,PET SUPPLIES,38,23,Santo Domingo,Santo Domingo de los Tsachilas,B,6
+22,CELEBRATION,39,4,Puyo,Pastaza,C,7
+23,DAIRY,40,6,Ambato,Tungurahua,D,9
+23,EGGS,41,8,Ambato,Tungurahua,D,9
+23,FROZEN FOODS,42,9,Ambato,Tungurahua,D,9
+23,SEAFOOD,43,29,Ambato,Tungurahua,D,9
+24,PET SUPPLIES,44,23,Guayaquil,Guayas,D,1
+24,PLAYERS AND ELECTRONICS,45,24,Guayaquil,Guayas,D,1
+25,FROZEN FOODS,46,9,Salinas,Santa Elena,D,1
+25,"LIQUOR,WINE,BEER",47,19,Salinas,Santa Elena,D,1
+26,CLEANING,48,5,Guayaquil,Guayas,D,10
+26,GROCERY I,49,10,Guayaquil,Guayas,D,10
+28,FROZEN FOODS,50,9,Guayaquil,Guayas,E,10
+28,PERSONAL CARE,51,22,Guayaquil,Guayas,E,10
+29,"LIQUOR,WINE,BEER",52,19,Guayaquil,Guayas,E,10
+29,POULTRY,53,25,Guayaquil,Guayas,E,10
+29,PRODUCE,54,27,Guayaquil,Guayas,E,10
+29,SCHOOL AND OFFICE SUPPLIES,55,28,Guayaquil,Guayas,E,10
+30,HOME AND KITCHEN II,56,14,Guayaquil,Guayas,C,3
+30,SEAFOOD,57,29,Guayaquil,Guayas,C,3
+31,DELI,58,7,Babahoyo,Los Rios,B,10
+32,MEATS,59,21,Guayaquil,Guayas,C,3
+33,PET SUPPLIES,60,23,Quevedo,Los Rios,C,3
+34,BEAUTY,61,1,Guayaquil,Guayas,B,6
+34,PET SUPPLIES,62,23,Guayaquil,Guayas,B,6
+35,POULTRY,63,25,Playas,Guayas,C,3
+37,AUTOMOTIVE,64,0,Cuenca,Azuay,D,2
+37,EGGS,65,8,Cuenca,Azuay,D,2
+37,PLAYERS AND ELECTRONICS,66,24,Cuenca,Azuay,D,2
+38,PET SUPPLIES,67,23,Loja,Loja,D,4
+40,BEAUTY,68,1,Machala,El Oro,C,3
+41,BEVERAGES,69,2,Machala,El Oro,D,4
+41,MAGAZINES,70,20,Machala,El Oro,D,4
+41,PRODUCE,71,27,Machala,El Oro,D,4
+42,BEVERAGES,72,2,Cuenca,Azuay,D,2
+42,HOME CARE,73,16,Cuenca,Azuay,D,2
+43,HOME AND KITCHEN I,74,13,Esmeraldas,Esmeraldas,E,10
+44,BREAD/BAKERY,75,3,Quito,Pichincha,A,5
+44,POULTRY,76,25,Quito,Pichincha,A,5
+46,AUTOMOTIVE,77,0,Quito,Pichincha,A,14
+46,EGGS,78,8,Quito,Pichincha,A,14
+46,PERSONAL CARE,79,22,Quito,Pichincha,A,14
+47,HARDWARE,80,12,Quito,Pichincha,A,14
+47,LINGERIE,81,18,Quito,Pichincha,A,14
+48,BEAUTY,82,1,Quito,Pichincha,A,14
+48,POULTRY,83,25,Quito,Pichincha,A,14
+49,CLEANING,84,5,Quito,Pichincha,A,11
+49,HOME APPLIANCES,85,15,Quito,Pichincha,A,11
+49,PREPARED FOODS,86,26,Quito,Pichincha,A,11
+50,HOME AND KITCHEN I,87,13,Ambato,Tungurahua,A,14
+50,"LIQUOR,WINE,BEER",88,19,Ambato,Tungurahua,A,14
+51,BEVERAGES,89,2,Guayaquil,Guayas,A,17
+51,FROZEN FOODS,90,9,Guayaquil,Guayas,A,17
+51,GROCERY II,91,11,Guayaquil,Guayas,A,17
+51,LAWN AND GARDEN,92,17,Guayaquil,Guayas,A,17
+51,PERSONAL CARE,93,22,Guayaquil,Guayas,A,17
+51,PREPARED FOODS,94,26,Guayaquil,Guayas,A,17
+53,BREAD/BAKERY,95,3,Manta,Manabi,D,13
+53,EGGS,96,8,Manta,Manabi,D,13
+53,GROCERY II,97,11,Manta,Manabi,D,13
+53,SEAFOOD,98,29,Manta,Manabi,D,13
+54,SEAFOOD,99,29,El Carmen,Manabi,C,3

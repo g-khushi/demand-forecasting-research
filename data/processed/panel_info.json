@@ -1,0 +1,17 @@
+{
+  "split_idx": {
+    "val_start": 678,
+    "cal_start": 762,
+    "test_start": 846
+  },
+  "cal_names": [
+    "dow_sin",
+    "dow_cos",
+    "dom_sin",
+    "dom_cos",
+    "month_sin",
+    "month_cos",
+    "is_payday",
+    "is_national_holiday"
+  ]
+}

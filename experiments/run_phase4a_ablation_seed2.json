@@ -1,0 +1,24 @@
+{
+  "args": {
+    "config": "configs/config.yaml",
+    "models": [
+      "mariod",
+      "mariod_haware",
+      "mariod_prenorm"
+    ],
+    "scenarios": null,
+    "seed": 2,
+    "n_series": null,
+    "epochs": null,
+    "raw_dir": null,
+    "rebuild": false,
+    "tag": "phase4a_ablation_seed2",
+    "no_save_ckpt": false
+  },
+  "split_idx": {
+    "val_start": 678,
+    "cal_start": 762,
+    "test_start": 846
+  },
+  "n_series": 100
+}

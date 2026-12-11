@@ -1,0 +1,23 @@
+{
+  "args": {
+    "config": "configs/config.yaml",
+    "models": [
+      "tft"
+    ],
+    "scenarios": [
+      "clean"
+    ],
+    "seed": 0,
+    "n_series": 100,
+    "epochs": 2,
+    "raw_dir": null,
+    "rebuild": true,
+    "tag": "phase3_tft_smoke"
+  },
+  "split_idx": {
+    "val_start": 678,
+    "cal_start": 762,
+    "test_start": 846
+  },
+  "n_series": 100
+}

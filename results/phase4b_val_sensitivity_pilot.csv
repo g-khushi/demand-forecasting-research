@@ -1,0 +1,14 @@
+scenario,mariod_v2,mariod_v2_ra_heur,mariod_v2_ra_learn_aug
+block_14,4.9,3.8,1.3
+block_7,5.0,4.4,2.3
+clean,0.0,0.0,0.0
+combined,16.5,11.0,7.2
+delay_1,15.2,8.9,3.4
+delay_3,12.4,7.4,4.2
+delay_7,5.5,7.5,1.4
+missing_10,3.0,2.1,0.9
+missing_30,9.2,8.6,3.2
+missing_50,12.5,10.3,5.5
+noise_high,5.2,2.5,0.3
+noise_low,0.5,0.3,-0.1
+outliers,3.2,2.1,1.5

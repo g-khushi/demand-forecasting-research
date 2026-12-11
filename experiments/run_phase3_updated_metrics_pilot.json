@@ -1,0 +1,24 @@
+{
+  "args": {
+    "config": "configs/config.yaml",
+    "models": [
+      "seasonal_naive",
+      "lightgbm"
+    ],
+    "scenarios": [
+      "clean"
+    ],
+    "seed": 0,
+    "n_series": 100,
+    "epochs": null,
+    "raw_dir": null,
+    "rebuild": true,
+    "tag": "phase3_updated_metrics_pilot"
+  },
+  "split_idx": {
+    "val_start": 678,
+    "cal_start": 762,
+    "test_start": 846
+  },
+  "n_series": 100
+}

@@ -1,0 +1,14 @@
+scenario,mariod_v2
+block_14,4.4
+block_7,3.5
+clean,0.0
+combined,13.4
+delay_1,2.6
+delay_3,7.6
+delay_7,0.2
+missing_10,1.8
+missing_30,4.7
+missing_50,7.4
+noise_high,4.8
+noise_low,0.4
+outliers,10.6
