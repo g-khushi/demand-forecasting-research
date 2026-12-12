@@ -1,0 +1,52 @@
+{
+  "seed": 0,
+  "selected_lambda": 0.2,
+  "loss_scales": {
+    "mse_scale": 1.3032636642456055,
+    "quantile_scale": 0.34651852003546607,
+    "reference_method": "last_observation",
+    "n_training_windows": 20300
+  },
+  "candidate_results": [
+    {
+      "lambda_mse": 0.2,
+      "validation_mse": 1.8016562404880276,
+      "validation_pinball": 0.22075291224888394,
+      "normalized_point_score": 1.3824188381181615,
+      "normalized_quantile_score": 0.6370594917301676,
+      "combined_score": 1.0097391649241645
+    },
+    {
+      "lambda_mse": 0.4,
+      "validation_mse": 1.8099073375355115,
+      "validation_pinball": 0.22722170610964557,
+      "normalized_point_score": 1.3887499415424713,
+      "normalized_quantile_score": 0.6557274516998095,
+      "combined_score": 1.0222386966211405
+    },
+    {
+      "lambda_mse": 0.5,
+      "validation_mse": 1.791779927835836,
+      "validation_pinball": 0.22752701928605248,
+      "normalized_point_score": 1.3748406995394966,
+      "normalized_quantile_score": 0.6566085393149121,
+      "combined_score": 1.0157246194272043
+    },
+    {
+      "lambda_mse": 0.6,
+      "validation_mse": 1.783561504413555,
+      "validation_pinball": 0.22909937078302556,
+      "normalized_point_score": 1.3685346667329747,
+      "normalized_quantile_score": 0.6611461077450559,
+      "combined_score": 1.0148403872390153
+    },
+    {
+      "lambda_mse": 0.8,
+      "validation_mse": 1.793186415635146,
+      "validation_pinball": 0.23225125135281385,
+      "normalized_point_score": 1.3759199038769583,
+      "normalized_quantile_score": 0.6702419580028306,
+      "combined_score": 1.0230809309398945
+    }
+  ]
+}

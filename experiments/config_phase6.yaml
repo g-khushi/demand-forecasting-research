@@ -1,0 +1,122 @@
+
+# Phase 6: Adaptive Conformal Prediction
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  results_dir: results
+  ckpt_dir: checkpoints
+
+data:
+  n_series: 100
+  start_date: "2015-01-01"
+  min_nonzero_frac: 0.5
+  seed: 42
+
+  in_len: 56
+  horizon: 14
+
+  val_days: 84
+  cal_days: 84
+  test_days: 112
+
+  train_stride: 3
+  eval_stride: 7
+
+  known_future:
+    onpromotion: true
+    oil: false
+    transactions: false
+
+models:
+  d_model: 64
+  n_heads: 4
+  n_layers: 2
+  d_ff: 128
+  dropout: 0.1
+  exog_dropout: 0.3
+  use_mask: false
+  quantiles: [0.1, 0.5, 0.9]
+
+phase6:
+  alpha: 0.20
+  gamma: 0.01
+  min_alpha: 0.01
+  max_alpha: 0.99
+  calibration_method: horizon_specific
+  feedback: delayed
+  adaptive_initialization: calibration_scores
+
+  models:
+    - mariod_v2_quantile
+    - mariod_v2_hybrid
+
+  seeds: [0, 1, 2]
+
+  scenarios:
+    - clean
+    - missing_10
+    - missing_30
+    - missing_50
+    - delay_1
+    - delay_3
+    - delay_7
+    - noise_low
+    - noise_high
+    - block_7
+    - block_14
+    - outliers
+    - combined
+
+train:
+  epochs: 30
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 6
+  grad_clip: 1.0
+
+degradation:
+  seed: 2024
+  scenarios:
+    clean: []
+
+    missing_10:
+      - {type: missing, rate: 0.10}
+
+    missing_30:
+      - {type: missing, rate: 0.30}
+
+    missing_50:
+      - {type: missing, rate: 0.50}
+
+    delay_1:
+      - {type: delay, days: 1}
+
+    delay_3:
+      - {type: delay, days: 3}
+
+    delay_7:
+      - {type: delay, days: 7}
+
+    noise_low:
+      - {type: noise, sigma: 0.25}
+
+    noise_high:
+      - {type: noise, sigma: 0.75}
+
+    block_7:
+      - {type: block, length: 7, coverage: 0.20}
+
+    block_14:
+      - {type: block, length: 14, coverage: 0.20}
+
+    outliers:
+      - {type: outliers, rate: 0.02, magnitude: 5.0}
+
+    combined:
+      - {type: delay, days: 3}
+      - {type: noise, sigma: 0.25}
+      - {type: outliers, rate: 0.01, magnitude: 4.0}
+      - {type: missing, rate: 0.30}
+      - {type: block, length: 7, coverage: 0.10}

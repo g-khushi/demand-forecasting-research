@@ -1,0 +1,33 @@
+{
+  "split": "val",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "tag": "final",
+  "selected_lambdas": {
+    "0": 0.2,
+    "1": 0.4,
+    "2": 0.5
+  },
+  "n_series": 100,
+  "n_train_windows": 20300,
+  "n_validation_windows": 1100,
+  "n_evaluation_windows": 1100,
+  "scenarios": [
+    "clean",
+    "missing_10",
+    "missing_30",
+    "missing_50",
+    "delay_1",
+    "delay_3",
+    "delay_7",
+    "noise_low",
+    "noise_high",
+    "block_7",
+    "block_14",
+    "outliers",
+    "combined"
+  ]
+}
